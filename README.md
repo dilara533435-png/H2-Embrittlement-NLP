@@ -1,7 +1,7 @@
 [README.txt](https://github.com/user-attachments/files/36850005/README.txt)
 CENG 419 Natural Language Processing - Term Project
 Title: Automated Extraction of Hydrogen Embrittlement Parameters in Natural Gas Pipelines Using a Rule-Based NLP Approach
-Authors: Dilara Celik (230414027), Fatma Nehir Gokdemir (230419051)
+Authors: Dilara Celik 
 Date: December 25, 2026
 
 FOLDER STRUCTURE
