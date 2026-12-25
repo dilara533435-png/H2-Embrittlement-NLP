@@ -1,0 +1,151 @@
+ID,PNGE_H2_BLEND_RATIO,PNGE_OPERATING_COND,PNGE_GAS_IMPURITY
+1,gaseous hydrogen,,
+2,,,
+3,gaseous hydrogen,8 MPa; 55 MPa,
+4,,12 MPa,CO2
+5,,,
+6,hydrogen-blended natural gas,,
+7,,,
+8,,6 MPa,nitrogen
+9,,293 K; 283 K,
+11,hydrogen-blended natural gas; 75% H2; 100% H2; pure H2,6.3 MPa,CH4
+12,,,
+13,Gaseous hydrogen; gaseous hydrogen; pure hydrogen,81 bar; 94 bar,oxygen; 1000 ppm; 12000 ppm
+14,,,CO2; H2S; 21 ppm
+15,gaseous hydrogen,6.3 MPa,
+18,gaseous hydrogen,room temperature,
+21,gaseous hydrogen,10 MPa; room temperature,
+22,hydrogen-blended natural gas; gaseous hydrogen,,oxygen; O2; CO; 0–100 vppm
+23,,,
+24,pure H2,,oxygen; 1000 vppm
+26,,,
+27,gaseous hydrogen,1 MPa; 3 MPa,N2
+28,hydrogen blended natural gas,,methane; CH4
+29,,,
+32,,,
+33,,,
+34,,4 MPa,
+35,,,
+36,,,1 ppm
+37,,25 °C; −80 °C,
+38,,,
+40,,,
+41,gaseous hydrogen,room temperature; 40 MPa; 44.2 MPa; 42.5 MPa,
+42,gaseous hydrogen,0 to 12 MPa; 12 MPa; room temperature,
+43,,,
+44,,,NaCl
+45,,,
+47,hydrogen-blended natural gas,12 MPa,
+48,,,
+49,,,
+50,,315 K,
+51,,,
+52,gaseous hydrogen; hydrogen-blended natural gas,20 °C; 60 °C,
+53,,,
+54,,cyclic pressure,
+55,hydrogen blended natural gas,4 MPa,
+58,,,
+59,,660 °C,
+60,,,helium
+62,,25 °C; −80 °C,
+63,,800 °C; 500 °C,
+64,,,
+65,hydrogen-blended natural gas; 30 vol.% H2,12 MPa; 4 MPa,CO2; nitrogen
+71,,,
+72,,,
+73,,,
+74,,,
+75,20% H2,28 MPa; 8 MPa,CO; O2; 500 vppm; 1000 vppm
+78,Gaseous hydrogen,,
+81,,950 °C; 200 °C,
+82,hydrogen-blended natural gas,1.5 MPa,
+84,5 vol% hydrogen; gaseous hydrogen,10 MPa,
+86,,5.0 MPa,
+88,,,
+89,,92 MPa,
+90,,,
+91,gaseous hydrogen,,
+92,gaseous hydrogen; hydrogen blended natural gas; 0–20 vol% hydrogen; 10% hydrogen,,
+93,,369 MPa; 189 MPa; 181 MPa; 192 MPa; 179 MPa; 177 MPa,
+95,pure hydrogen; 7.5 % hydrogen,0 to 6.9 MPa; ambient temperature; 0.52 MPa,
+97,pure hydrogen,6.3 MPa,
+98,gaseous hydrogen; hydrogen-blended natural gas,,
+99,,,H2S
+100,,7.2 MPa,
+101,,,
+102,,,
+103,gaseous hydrogen,,
+104,,−50°C,
+106,,,
+107,pure hydrogen,,oxygen
+108,,,H2S
+109,,,
+110,,,
+111,,,
+112,100% hydrogen,room temperature; 2.07 MPa; 300 psi,
+113,,,
+114,hydrogen-blended natural gas; 30 vol% hydrogen,10 MPa,
+115,,,
+117,,,oxygen
+118,,−15℃; 60℃; 8 MPa; 1 MPa,
+119,gaseous hydrogen,13.8MPa,
+120,,,
+121,,,H2S
+122,gaseous hydrogen,6 MPa,
+124,,,
+127,,,
+128,,20 MPa,
+130,,6.3 MPa,
+131,,room temperature; 0 °C,
+132,,,CH4; H2S; CO2
+134,,,
+135,100% H2; 1% H2; 1% hydrogen,10 MPa,methane
+137,,,
+139,,,
+140,hydrogen blended natural gas,,nitrogen
+141,,,methane; CH4
+142,,,NaOH
+143,,592 MPa; 560 MPa; 668 MPa; 640 MPa,NaCl
+145,,room temperature,
+146,Hydrogen-blended natural gas,,
+147,75 % H2,12 MPa,CO
+148,,,CO2
+150,,,
+152,,,NS4
+154,,,
+155,,1840 MPa; 1620 MPa; 142 MPa; 146 MPa,
+156,,,
+157,,1.22 MPa; 0 °C,
+158,,,
+160,,,
+161,,620 °C,H2S
+162,,450 MPa; 49 MPa; 0.6 MPa,
+163,gaseous hydrogen; hydrogen-blended natural gas,,
+164,Gaseous hydrogen; pure H2; gaseous hydrogen,,CH4
+167,hydrogen-blended natural gas,,
+168,,-80°C; 20°C; room temperature,
+169,,,
+170,,550 °C; 650 °C; 600 °C,
+172,,,
+173,,,
+174,gaseous hydrogen,20 MPa,
+176,,,
+177,,,
+179,gaseous hydrogen,,
+180,,,
+181,gaseous hydrogen; pure hydrogen,200 bar; 100 bar,Oxygen; oxygen; 50–500 vppm; 50 vppm; 500 vppm
+182,,,
+184,,,
+185,,−10 °C; 497 MPa; 537 MPa; 574 MPa,
+186,,,
+188,,11 MPa; 18 MPa,
+189,,,
+190,,,
+191,,12 MPa; 251.73 MPa; 95.7 MPa,
+192,,,
+193,,,H2S
+194,hydrogen-blended natural gas,8 MPa,
+195,,,helium
+197,,,
+199,,,
+200,,0.6MPa,nitrogen

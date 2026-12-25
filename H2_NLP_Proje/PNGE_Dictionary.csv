@@ -1,0 +1,33 @@
+﻿Label,Subtype,Canonical,Turkish,Variant,Status,Reference,Pattern
+H2_BLEND_RATIO,blend_percent,H2 blend percentage,H2 karışım yüzdesi,10% H2,candidate,P,\d+(?:\.\d+)?(?:\s*(?:–|-|to)\s*\d+(?:\.\d+)?)?\s*(?:vol\.?\s*)?%\s*(?:H2|H₂|hydrogen(?:[\-\s]blended)?)
+H2_BLEND_RATIO,blend_phrase,hydrogen-blended natural gas,hidrojen harmanlı doğal gaz,HBNG,candidate,P,hydrogen[\-\s]blended\s+natural\s+gas
+H2_BLEND_RATIO,blend_phrase,hydrogen-blended natural gas,hidrojen harmanlı doğal gaz,HBNG,review,P,HBNG
+H2_BLEND_RATIO,blend_phrase,H2-blended natural gas,H2 harmanlı doğal gaz,H2-blended,candidate,P,H2[\-\s]blended\s+natural\s+gas
+H2_BLEND_RATIO,blend_phrase,pure hydrogen,saf hidrojen,pure gaseous hydrogen,candidate,P,pure\s+(?:gaseous\s+)?hydrogen
+H2_BLEND_RATIO,blend_phrase,pure hydrogen,saf hidrojen,pure H2,candidate,P,pure\s+H[2₂]
+H2_BLEND_RATIO,blend_phrase,pure hydrogen,saf hidrojen,100% H2,candidate,P,100\s*%\s*H[2₂]
+H2_BLEND_RATIO,blend_phrase,gaseous hydrogen,gaz fazı hidrojen,gaseous hydrogen,candidate,P,gaseous\s+hydrogen
+OPERATING_COND,pressure,pressure (MPa),basınç (MPa),6.3 MPa,candidate,P,\d+(?:\.\d+)?(?:\s*(?:–|-|to)\s*\d+(?:\.\d+)?)?\s*MPa
+OPERATING_COND,pressure,pressure (bar),basınç (bar),81 bar,candidate,P,\d+(?:\.\d+)?(?:\s*(?:–|-|to)\s*\d+(?:\.\d+)?)?\s*bar
+OPERATING_COND,pressure,pressure (psi),basınç (psi),500 psi,candidate,P,\d+(?:\.\d+)?(?:\s*(?:–|-|to)\s*\d+(?:\.\d+)?)?\s*psi
+OPERATING_COND,temperature,temperature (°C),sıcaklık (°C),25 °C,candidate,P,[−\-]?\d+(?:\.\d+)?(?:\s*(?:–|-|to)\s*[−\-]?\d+(?:\.\d+)?)?\s*(?:°C|℃|oC)
+OPERATING_COND,temperature,temperature (K),sıcaklık (K),293 K,candidate,P,\d+(?:\.\d+)?\s*K
+OPERATING_COND,potential,potential (mV),potansiyel (mV),-980 mV,candidate,P,[−\-]?\d+(?:\.\d+)?\s*mV
+OPERATING_COND,temp_condition,ambient/room temperature,ortam/oda sıcaklığı,room temperature,candidate,P,room\s+temperature
+OPERATING_COND,temp_condition,ambient/room temperature,ortam/oda sıcaklığı,ambient temperature,candidate,P,ambient\s+temperature
+OPERATING_COND,press_condition,cyclic pressure,döngüsel basınç,cyclic pressure,candidate,P,cyclic\s+pressure
+GAS_IMPURITY,impurity_gas,CO2,karbondioksit,CO2,review,P,CO[2₂]
+GAS_IMPURITY,impurity_gas,H2S,hidrojen sülfür,H2S,review,P,H[2₂]S
+GAS_IMPURITY,impurity_gas,O2,oksijen,O2,review,P,O[2₂]
+GAS_IMPURITY,impurity_gas,O2,oksijen,oxygen,candidate,P,oxygen
+GAS_IMPURITY,impurity_gas,CO,karbonmonoksit,CO,review,P,CO
+GAS_IMPURITY,impurity_gas,CH4,metan,CH4,review,P,CH[4₄]
+GAS_IMPURITY,impurity_gas,CH4,metan,methane,candidate,P,methane
+GAS_IMPURITY,impurity_gas,N2,azot,N2,review,P,N[2₂]
+GAS_IMPURITY,impurity_gas,N2,azot,nitrogen,candidate,P,nitrogen
+GAS_IMPURITY,impurity_gas,helium,helyum,helium,candidate,P,helium
+GAS_IMPURITY,conc_unit,impurity concentration (ppm),safsızlık derişimi (ppm),1000 vppm,candidate,P,\d+(?:[–\-]\d+|\s*to\s*\d+)?\s*(?:v?ppm)
+GAS_IMPURITY,environment,sour environment,ekşi gaz ortamı,sour gas,candidate,P,sour\s+(?:gas|environment)
+GAS_IMPURITY,solution,NaCl,NaCl çözeltisi,NaCl,review,P,NaCl
+GAS_IMPURITY,solution,NaOH,NaOH çözeltisi,NaOH,review,P,NaOH
+GAS_IMPURITY,solution,NS4 solution,NS4 çözeltisi,NS4,review,P,NS4

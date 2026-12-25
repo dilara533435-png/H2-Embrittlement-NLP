@@ -1,0 +1,227 @@
+﻿Label,Subtype,Canonical,Turkish,Variant,Status,Reference,Pattern
+STEEL_GRADE,grade,X42,X42 çeliği,X42,candidate,P,X42
+STEEL_GRADE,grade,X42,X42 çeliği,X-42,candidate,P,X[\s‐‑–—-]*42
+STEEL_GRADE,grade,X42,X42 çeliği,API 5L X-42,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+X[\s‐‑–—-]*42
+STEEL_GRADE,grade,X42,X42 çeliği,API5L X-42,candidate,P,API5L[\s‐‑–—-]+X[\s‐‑–—-]*42
+STEEL_GRADE,grade,X42,X42 çeliği,API 5L Gr. X-42,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Gr\.[\s‐‑–—-]+X[\s‐‑–—-]*42
+STEEL_GRADE,grade,X42,X42 çeliği,API 5L Grade X-42,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Grade[\s‐‑–—-]+X[\s‐‑–—-]*42
+STEEL_GRADE,grade,X46,X46 çeliği,X46,candidate,P,X46
+STEEL_GRADE,grade,X46,X46 çeliği,X-46,candidate,P,X[\s‐‑–—-]*46
+STEEL_GRADE,grade,X46,X46 çeliği,API 5L X-46,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+X[\s‐‑–—-]*46
+STEEL_GRADE,grade,X46,X46 çeliği,API5L X-46,candidate,P,API5L[\s‐‑–—-]+X[\s‐‑–—-]*46
+STEEL_GRADE,grade,X46,X46 çeliği,API 5L Gr. X-46,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Gr\.[\s‐‑–—-]+X[\s‐‑–—-]*46
+STEEL_GRADE,grade,X46,X46 çeliği,API 5L Grade X-46,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Grade[\s‐‑–—-]+X[\s‐‑–—-]*46
+STEEL_GRADE,grade,X52,X52 çeliği,X52,candidate,P,X52
+STEEL_GRADE,grade,X52,X52 çeliği,X-52,candidate,P,X[\s‐‑–—-]*52
+STEEL_GRADE,grade,X52,X52 çeliği,API 5L X-52,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+X[\s‐‑–—-]*52
+STEEL_GRADE,grade,X52,X52 çeliği,API5L X-52,candidate,P,API5L[\s‐‑–—-]+X[\s‐‑–—-]*52
+STEEL_GRADE,grade,X52,X52 çeliği,API 5L Gr. X-52,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Gr\.[\s‐‑–—-]+X[\s‐‑–—-]*52
+STEEL_GRADE,grade,X52,X52 çeliği,API 5L Grade X-52,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Grade[\s‐‑–—-]+X[\s‐‑–—-]*52
+STEEL_GRADE,grade,X56,X56 çeliği,X56,candidate,P,X56
+STEEL_GRADE,grade,X56,X56 çeliği,X-56,candidate,P,X[\s‐‑–—-]*56
+STEEL_GRADE,grade,X56,X56 çeliği,API 5L X-56,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+X[\s‐‑–—-]*56
+STEEL_GRADE,grade,X56,X56 çeliği,API5L X-56,candidate,P,API5L[\s‐‑–—-]+X[\s‐‑–—-]*56
+STEEL_GRADE,grade,X56,X56 çeliği,API 5L Gr. X-56,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Gr\.[\s‐‑–—-]+X[\s‐‑–—-]*56
+STEEL_GRADE,grade,X56,X56 çeliği,API 5L Grade X-56,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Grade[\s‐‑–—-]+X[\s‐‑–—-]*56
+STEEL_GRADE,grade,X60,X60 çeliği,X60,candidate,P,X60
+STEEL_GRADE,grade,X60,X60 çeliği,X-60,candidate,P,X[\s‐‑–—-]*60
+STEEL_GRADE,grade,X60,X60 çeliği,API 5L X-60,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+X[\s‐‑–—-]*60
+STEEL_GRADE,grade,X60,X60 çeliği,API5L X-60,candidate,P,API5L[\s‐‑–—-]+X[\s‐‑–—-]*60
+STEEL_GRADE,grade,X60,X60 çeliği,API 5L Gr. X-60,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Gr\.[\s‐‑–—-]+X[\s‐‑–—-]*60
+STEEL_GRADE,grade,X60,X60 çeliği,API 5L Grade X-60,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Grade[\s‐‑–—-]+X[\s‐‑–—-]*60
+STEEL_GRADE,grade,X65,X65 çeliği,X65,candidate,P,X65
+STEEL_GRADE,grade,X65,X65 çeliği,X-65,candidate,P,X[\s‐‑–—-]*65
+STEEL_GRADE,grade,X65,X65 çeliği,API 5L X-65,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+X[\s‐‑–—-]*65
+STEEL_GRADE,grade,X65,X65 çeliği,API5L X-65,candidate,P,API5L[\s‐‑–—-]+X[\s‐‑–—-]*65
+STEEL_GRADE,grade,X65,X65 çeliği,API 5L Gr. X-65,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Gr\.[\s‐‑–—-]+X[\s‐‑–—-]*65
+STEEL_GRADE,grade,X65,X65 çeliği,API 5L Grade X-65,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Grade[\s‐‑–—-]+X[\s‐‑–—-]*65
+STEEL_GRADE,grade,X70,X70 çeliği,X70,candidate,P,X70
+STEEL_GRADE,grade,X70,X70 çeliği,X-70,candidate,P,X[\s‐‑–—-]*70
+STEEL_GRADE,grade,X70,X70 çeliği,API 5L X-70,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+X[\s‐‑–—-]*70
+STEEL_GRADE,grade,X70,X70 çeliği,API5L X-70,candidate,P,API5L[\s‐‑–—-]+X[\s‐‑–—-]*70
+STEEL_GRADE,grade,X70,X70 çeliği,API 5L Gr. X-70,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Gr\.[\s‐‑–—-]+X[\s‐‑–—-]*70
+STEEL_GRADE,grade,X70,X70 çeliği,API 5L Grade X-70,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Grade[\s‐‑–—-]+X[\s‐‑–—-]*70
+STEEL_GRADE,grade,X80,X80 çeliği,X80,candidate,P,X80
+STEEL_GRADE,grade,X80,X80 çeliği,X-80,candidate,P,X[\s‐‑–—-]*80
+STEEL_GRADE,grade,X80,X80 çeliği,API 5L X-80,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+X[\s‐‑–—-]*80
+STEEL_GRADE,grade,X80,X80 çeliği,API5L X-80,candidate,P,API5L[\s‐‑–—-]+X[\s‐‑–—-]*80
+STEEL_GRADE,grade,X80,X80 çeliği,API 5L Gr. X-80,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Gr\.[\s‐‑–—-]+X[\s‐‑–—-]*80
+STEEL_GRADE,grade,X80,X80 çeliği,API 5L Grade X-80,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Grade[\s‐‑–—-]+X[\s‐‑–—-]*80
+STEEL_GRADE,grade,X100,X100 çeliği,X100,candidate,P,X100
+STEEL_GRADE,grade,X100,X100 çeliği,X-100,candidate,P,X[\s‐‑–—-]*100
+STEEL_GRADE,grade,X100,X100 çeliği,API 5L X-100,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+X[\s‐‑–—-]*100
+STEEL_GRADE,grade,X100,X100 çeliği,API5L X-100,candidate,P,API5L[\s‐‑–—-]+X[\s‐‑–—-]*100
+STEEL_GRADE,grade,X100,X100 çeliği,API 5L Gr. X-100,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Gr\.[\s‐‑–—-]+X[\s‐‑–—-]*100
+STEEL_GRADE,grade,X100,X100 çeliği,API 5L Grade X-100,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Grade[\s‐‑–—-]+X[\s‐‑–—-]*100
+STEEL_GRADE,grade,X120,X120 çeliği,X120,candidate,P,X120
+STEEL_GRADE,grade,X120,X120 çeliği,X-120,candidate,P,X[\s‐‑–—-]*120
+STEEL_GRADE,grade,X120,X120 çeliği,API 5L X-120,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+X[\s‐‑–—-]*120
+STEEL_GRADE,grade,X120,X120 çeliği,API5L X-120,candidate,P,API5L[\s‐‑–—-]+X[\s‐‑–—-]*120
+STEEL_GRADE,grade,X120,X120 çeliği,API 5L Gr. X-120,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Gr\.[\s‐‑–—-]+X[\s‐‑–—-]*120
+STEEL_GRADE,grade,X120,X120 çeliği,API 5L Grade X-120,candidate,P,API[\s‐‑–—-]+5L[\s‐‑–—-]+Grade[\s‐‑–—-]+X[\s‐‑–—-]*120
+STEEL_GRADE,grade,L360MH,L360MH çeliği,L360MH,candidate,P,L360MH
+STEEL_GRADE,grade,L360MH,L360MH çeliği,L-360-MH,candidate,P,L[\s‐‑–—-]*360[\s‐‑–—-]*MH
+STEEL_GRADE,grade,X52M,X52M çeliği,X52M,candidate,DEV,X\s*52\s*M
+STEEL_GRADE,grade,X52QS,X52QS çeliği,X52QS,candidate,DEV,X\s*52\s*QS
+STEEL_GRADE,grade,L245MH,L245MH çeliği,L245MH,candidate,DEV,L245MH
+STEEL_GRADE,grade,L245,L245 çeliği,L245,candidate,DEV,L245
+STEEL_GRADE,grade,grade 290,grade 290 çeliği,grade 290,candidate,DEV,grade[\s‐‑–—-]+290
+STEEL_GRADE,grade,API 5L-B,API 5L-B çeliği,API 5L-B,candidate,DEV,API[\s‐‑–—-]+5L[\s‐‑–—-]*B
+STEEL_GRADE,designation,X52Nb-V,X52Nb-V çeliği,X52Nb-V,candidate,DEV,X\s*52\s*Nb[\s‐‑–—-]*V
+STEEL_GRADE,designation,X52C-Mn,X52C-Mn çeliği,X52C-Mn,candidate,DEV,X\s*52\s*C[\s‐‑–—-]*Mn
+MICROSTRUCTURE,weld_zone,heat-affected zone,ısı tesiri altındaki bölge,heat-affected zone,candidate,P/W,heat[\s‐‑–—-]*affected[\s‐‑–—-]+zone
+MICROSTRUCTURE,weld_zone,heat-affected zone,ısı tesiri altındaki bölge,HAZ,review,P/W,HAZ
+MICROSTRUCTURE,weld_zone,heat-affected zone,ısı tesiri altındaki bölge,heat-affected zones,candidate,P/W,heat[\s‐‑–—-]*affected[\s‐‑–—-]+zones
+MICROSTRUCTURE,weld_zone,coarse-grained heat-affected zone,iri taneli ITAB,coarse-grained heat-affected zone,candidate,P/W,coarse[\s‐‑–—-]*grained[\s‐‑–—-]+heat[\s‐‑–—-]*affected[\s‐‑–—-]+zone
+MICROSTRUCTURE,weld_zone,coarse-grained heat-affected zone,iri taneli ITAB,CGHAZ,review,P/W,CGHAZ
+MICROSTRUCTURE,weld_zone,coarse-grained heat-affected zone,iri taneli ITAB,CG-HAZ,review,P/W,CG[\s‐‑–—-]*HAZ
+MICROSTRUCTURE,weld_zone,coarse-grained heat-affected zone,iri taneli ITAB,coarse grain HAZ,candidate,P/W,coarse[\s‐‑–—-]+grain[\s‐‑–—-]+HAZ
+MICROSTRUCTURE,weld_zone,coarse-grained heat-affected zone,iri taneli ITAB,coarse-grained HAZ,candidate,P/W,coarse[\s‐‑–—-]*grained[\s‐‑–—-]+HAZ
+MICROSTRUCTURE,weld_zone,fine-grained heat-affected zone,ince taneli ITAB,fine-grained heat-affected zone,candidate,P/W,fine[\s‐‑–—-]*grained[\s‐‑–—-]+heat[\s‐‑–—-]*affected[\s‐‑–—-]+zone
+MICROSTRUCTURE,weld_zone,fine-grained heat-affected zone,ince taneli ITAB,FGHAZ,review,P/W,FGHAZ
+MICROSTRUCTURE,weld_zone,fine-grained heat-affected zone,ince taneli ITAB,FG-HAZ,review,P/W,FG[\s‐‑–—-]*HAZ
+MICROSTRUCTURE,weld_zone,fine-grained heat-affected zone,ince taneli ITAB,fine-grained HAZ,candidate,P/W,fine[\s‐‑–—-]*grained[\s‐‑–—-]+HAZ
+MICROSTRUCTURE,weld_zone,intercritical heat-affected zone,kritik sıcaklıklar arası ITAB,intercritical heat-affected zone,candidate,P/W,intercritical[\s‐‑–—-]+heat[\s‐‑–—-]*affected[\s‐‑–—-]+zone
+MICROSTRUCTURE,weld_zone,intercritical heat-affected zone,kritik sıcaklıklar arası ITAB,ICHAZ,review,P/W,ICHAZ
+MICROSTRUCTURE,weld_zone,intercritical heat-affected zone,kritik sıcaklıklar arası ITAB,IC-HAZ,review,P/W,IC[\s‐‑–—-]*HAZ
+MICROSTRUCTURE,weld_zone,intercritical heat-affected zone,kritik sıcaklıklar arası ITAB,intercritical HAZ,candidate,P/W,intercritical[\s‐‑–—-]+HAZ
+MICROSTRUCTURE,weld_zone,subcritical heat-affected zone,kritik sıcaklık altı ITAB,subcritical heat-affected zone,candidate,P/W,subcritical[\s‐‑–—-]+heat[\s‐‑–—-]*affected[\s‐‑–—-]+zone
+MICROSTRUCTURE,weld_zone,subcritical heat-affected zone,kritik sıcaklık altı ITAB,SCHAZ,review,P/W,SCHAZ
+MICROSTRUCTURE,weld_zone,subcritical heat-affected zone,kritik sıcaklık altı ITAB,SC-HAZ,review,P/W,SC[\s‐‑–—-]*HAZ
+MICROSTRUCTURE,weld_zone,weld metal,kaynak metali,weld metal,candidate,P/W,weld[\s‐‑–—-]+metal
+MICROSTRUCTURE,weld_zone,weld metal,kaynak metali,WM,review,P/W,WM
+MICROSTRUCTURE,weld_zone,base metal,ana metal,base metal,candidate,P/W,base[\s‐‑–—-]+metal
+MICROSTRUCTURE,weld_zone,base metal,ana metal,BM,review,P/W,BM
+MICROSTRUCTURE,weld_zone,base metal,ana metal,parent metal,candidate,P/W,parent[\s‐‑–—-]+metal
+MICROSTRUCTURE,weld_zone,base metal,ana metal,base material,candidate,P/W,base[\s‐‑–—-]+material
+MICROSTRUCTURE,weld_zone,fusion zone,ergime bölgesi,fusion zone,candidate,P/W,fusion[\s‐‑–—-]+zone
+MICROSTRUCTURE,weld_zone,fusion zone,ergime bölgesi,FZ,review,P/W,FZ
+MICROSTRUCTURE,structure,ferrite-pearlite,ferrit-perlit,ferrite-pearlite,candidate,P/W,ferrite[\s‐‑–—-]*pearlite
+MICROSTRUCTURE,structure,ferrite-pearlite,ferrit-perlit,ferritic-pearlitic,candidate,P/W,ferritic[\s‐‑–—-]*pearlitic
+MICROSTRUCTURE,structure,ferrite-pearlite,ferrit-perlit,ferrite/pearlite,candidate,P/W,ferrite\s*/\s*pearlite
+MICROSTRUCTURE,structure,ferrite-pearlite,ferrit-perlit,ferrite and pearlite,candidate,P/W,ferrite[\s‐‑–—-]+and[\s‐‑–—-]+pearlite
+MICROSTRUCTURE,structure,ferrite-pearlite,ferrit-perlit,F/P,review,P/W,F\s*/\s*P
+MICROSTRUCTURE,structure,ferrite,ferrit,ferrite,candidate,P/W,ferrite
+MICROSTRUCTURE,structure,ferrite,ferrit,ferritic,candidate,P/W,ferritic
+MICROSTRUCTURE,structure,acicular ferrite,iğnemsi ferrit,acicular ferrite,candidate,P/W,acicular[\s‐‑–—-]+ferrite
+MICROSTRUCTURE,structure,acicular ferrite,iğnemsi ferrit,AF,review,P/W,AF
+MICROSTRUCTURE,structure,polygonal ferrite,çokgen ferrit,polygonal ferrite,candidate,P/W,polygonal[\s‐‑–—-]+ferrite
+MICROSTRUCTURE,structure,polygonal ferrite,çokgen ferrit,PF,review,P/W,PF
+MICROSTRUCTURE,structure,pearlite,perlit,pearlite,candidate,P/W,pearlite
+MICROSTRUCTURE,structure,pearlite,perlit,pearlitic,candidate,P/W,pearlitic
+MICROSTRUCTURE,structure,bainite,beynit,bainite,candidate,P/W,bainite
+MICROSTRUCTURE,structure,bainite,beynit,bainitic,candidate,P/W,bainitic
+MICROSTRUCTURE,structure,granular bainite,granüler beynit,granular bainite,candidate,P/W,granular[\s‐‑–—-]+bainite
+MICROSTRUCTURE,structure,lath bainite,lata beynit,lath bainite,candidate,P/W,lath[\s‐‑–—-]+bainite
+MICROSTRUCTURE,structure,martensite,martenzit,martensite,candidate,P/W,martensite
+MICROSTRUCTURE,structure,martensite,martenzit,martensitic,candidate,P/W,martensitic
+MICROSTRUCTURE,structure,tempered martensite,temperlenmiş martenzit,tempered martensite,candidate,P/W,tempered[\s‐‑–—-]+martensite
+MICROSTRUCTURE,structure,austenite,östenit,austenite,candidate,P/W,austenite
+MICROSTRUCTURE,structure,austenite,östenit,austenitic,candidate,P/W,austenitic
+MICROSTRUCTURE,structure,retained austenite,kalıntı östenit,retained austenite,candidate,P/W,retained[\s‐‑–—-]+austenite
+MICROSTRUCTURE,structure,martensite-austenite constituent,martenzit-östenit bileşeni,martensite-austenite constituent,candidate,P/W,martensite[\s‐‑–—-]*austenite[\s‐‑–—-]+constituent
+MICROSTRUCTURE,structure,martensite-austenite constituent,martenzit-östenit bileşeni,M/A,review,P/W,M\s*/\s*A
+MICROSTRUCTURE,structure,martensite-austenite constituent,martenzit-östenit bileşeni,M-A,review,P/W,M[\s‐‑–—-]*A
+MICROSTRUCTURE,structure,martensite-austenite constituent,martenzit-östenit bileşeni,M/A constituents,candidate,P/W,M\s*/\s*A[\s‐‑–—-]+constituents
+MICROSTRUCTURE,structure,martensite-austenite constituent,martenzit-östenit bileşeni,M-A constituents,candidate,P/W,M[\s‐‑–—-]*A[\s‐‑–—-]+constituents
+MICROSTRUCTURE,structure,martensite-austenite constituent,martenzit-östenit bileşeni,M/A islands,candidate,P/W,M\s*/\s*A[\s‐‑–—-]+islands
+MICROSTRUCTURE,structure,martensite-austenite constituent,martenzit-östenit bileşeni,M-A islands,candidate,P/W,M[\s‐‑–—-]*A[\s‐‑–—-]+islands
+MICROSTRUCTURE,structure,martensite-austenite constituent,martenzit-östenit bileşeni,martensite/austenite,candidate,P/W,martensite\s*/\s*austenite
+MICROSTRUCTURE,structure,martensite-austenite constituent,martenzit-östenit bileşeni,martensite-austenite,candidate,P/W,martensite[\s‐‑–—-]*austenite
+MICROSTRUCTURE,structure,martensite-austenite constituent,martenzit-östenit bileşeni,martensite-austenite constituents,candidate,P/W,martensite[\s‐‑–—-]*austenite[\s‐‑–—-]+constituents
+MICROSTRUCTURE,inclusion,MnS,mangan sülfür,MnS,review,P/I,MnS
+MICROSTRUCTURE,inclusion,MnS,mangan sülfür,manganese sulfide,candidate,P/I,manganese[\s‐‑–—-]+sulfide
+MICROSTRUCTURE,inclusion,MnS,mangan sülfür,manganese sulphide,candidate,P/I,manganese[\s‐‑–—-]+sulphide
+MICROSTRUCTURE,inclusion,MnS,mangan sülfür,MnS inclusions,candidate,P/I,MnS[\s‐‑–—-]+inclusions
+MICROSTRUCTURE,inclusion,MnS,mangan sülfür,MnS inclusion,candidate,P/I,MnS[\s‐‑–—-]+inclusion
+MICROSTRUCTURE,inclusion,Al2O3,alüminyum oksit,Al2O3,review,P/I,Al2O3
+MICROSTRUCTURE,inclusion,Al2O3,alüminyum oksit,Al₂O₃,review,P/I,Al₂O₃
+MICROSTRUCTURE,inclusion,Al2O3,alüminyum oksit,alumina,review,P/I,alumina
+MICROSTRUCTURE,inclusion,Al2O3,alüminyum oksit,aluminum oxide,review,P/I,aluminum[\s‐‑–—-]+oxide
+MICROSTRUCTURE,inclusion,Al2O3,alüminyum oksit,aluminium oxide,review,P/I,aluminium[\s‐‑–—-]+oxide
+MICROSTRUCTURE,inclusion,Al2O3,alüminyum oksit,Al2O3 inclusions,candidate,P/I,Al2O3[\s‐‑–—-]+inclusions
+MICROSTRUCTURE,inclusion,non-metallic inclusions,metalik olmayan kalıntılar,non-metallic inclusions,candidate,P/I,non[\s‐‑–—-]*metallic[\s‐‑–—-]+inclusions
+MICROSTRUCTURE,inclusion,non-metallic inclusions,metalik olmayan kalıntılar,non-metallic inclusion,candidate,P/I,non[\s‐‑–—-]*metallic[\s‐‑–—-]+inclusion
+MICROSTRUCTURE,structure,grain boundary ferrite,tane sınırı ferriti,grain boundary ferrite,candidate,DEV,grain[\s‐‑–—-]+boundary[\s‐‑–—-]+ferrite
+MICROSTRUCTURE,structure,grain boundary ferrite,tane sınırı ferriti,GBF,review,DEV,GBF
+MICROSTRUCTURE,structure,quasi-polygonal ferrite,yarı çokgen ferrit,quasi-polygonal ferrite,candidate,DEV,quasi[\s‐‑–—-]*polygonal[\s‐‑–—-]+ferrite
+MICROSTRUCTURE,structure,proeutectoid ferrite,ötektoid öncesi ferrit,proeutectoid ferrite,candidate,DEV,proeutectoid[\s‐‑–—-]+ferrite
+MICROSTRUCTURE,structure,banded ferrite,bantlı ferrit,banded ferrite,candidate,DEV,banded[\s‐‑–—-]+ferrite
+MICROSTRUCTURE,structure,cementite,sementit,cementite,candidate,DEV,cementite
+MICROSTRUCTURE,structure,carbides,karbürler,carbides,candidate,DEV,carbides
+MICROSTRUCTURE,structure,carbides,karbürler,carbide,candidate,DEV,carbide
+MICROSTRUCTURE,structure,grain boundaries,tane sınırları,grain boundaries,candidate,DEV,grain[\s‐‑–—-]+boundaries
+MICROSTRUCTURE,structure,grain boundaries,tane sınırları,grain boundary,candidate,DEV,grain[\s‐‑–—-]+boundary
+MICROSTRUCTURE,structure,high-angle grain boundaries,yüksek açılı tane sınırları,high-angle grain boundaries,candidate,DEV,high[\s‐‑–—-]*angle[\s‐‑–—-]+grain[\s‐‑–—-]+boundaries
+MICROSTRUCTURE,structure,dislocations,dislokasyonlar,dislocations,candidate,DEV,dislocations
+MICROSTRUCTURE,structure,dislocations,dislokasyonlar,dislocation density,candidate,DEV,dislocation[\s‐‑–—-]+density
+MICROSTRUCTURE,inclusion,Ti-rich inclusions,titanyumca zengin kalıntılar,Ti-rich inclusions,candidate,DEV,Ti[\s‐‑–—-]*rich[\s‐‑–—-]+inclusions
+MICROSTRUCTURE,inclusion,inclusions,kalıntılar,inclusions,candidate,DEV,inclusions
+MICROSTRUCTURE,weld_zone,girth weld,çevresel kaynak,girth weld,candidate,DEV,girth[\s‐‑–—-]+weld
+MICROSTRUCTURE,weld_zone,girth weld,çevresel kaynak,girth welds,candidate,DEV,girth[\s‐‑–—-]+welds
+MICROSTRUCTURE,weld_zone,weld zone,kaynak bölgesi,weld zone,candidate,DEV,weld[\s‐‑–—-]+zone
+MICROSTRUCTURE,weld_zone,welded joint,kaynaklı birleşim,welded joint,candidate,DEV,welded[\s‐‑–—-]+joint
+MICROSTRUCTURE,weld_zone,welded joint,kaynaklı birleşim,welded joints,candidate,DEV,welded[\s‐‑–—-]+joints
+MICROSTRUCTURE,weld_zone,root weld metal,kök pasosu kaynak metali,root weld metal,candidate,DEV,root[\s‐‑–—-]+weld[\s‐‑–—-]+metal
+MICROSTRUCTURE,film,corrosion product film,korozyon ürünü filmi,corrosion product film,candidate,DEV,corrosion[\s‐‑–—-]+product[\s‐‑–—-]+film
+DAMAGE_MECHANISM,mechanism,hydrogen embrittlement,hidrojen kırılganlığı,hydrogen embrittlement,candidate,P/W,hydrogen[\s‐‑–—-]+embrittlement
+DAMAGE_MECHANISM,mechanism,hydrogen embrittlement,hidrojen kırılganlığı,HE,review,P/W,HE
+DAMAGE_MECHANISM,mechanism,hydrogen embrittlement,hidrojen kırılganlığı,hydrogen-induced embrittlement,candidate,P/W,hydrogen[\s‐‑–—-]*induced[\s‐‑–—-]+embrittlement
+DAMAGE_MECHANISM,mechanism,hydrogen-enhanced localized plasticity,hidrojenin artırdığı yerel plastisite,hydrogen-enhanced localized plasticity,candidate,P/W,hydrogen[\s‐‑–—-]*enhanced[\s‐‑–—-]+localized[\s‐‑–—-]+plasticity
+DAMAGE_MECHANISM,mechanism,hydrogen-enhanced localized plasticity,hidrojenin artırdığı yerel plastisite,HELP,review,P/W,HELP
+DAMAGE_MECHANISM,mechanism,hydrogen-enhanced localized plasticity,hidrojenin artırdığı yerel plastisite,hydrogen-enhanced localised plasticity,candidate,P/W,hydrogen[\s‐‑–—-]*enhanced[\s‐‑–—-]+localised[\s‐‑–—-]+plasticity
+DAMAGE_MECHANISM,mechanism,hydrogen-enhanced decohesion,hidrojenin atomlar arası bağları zayıflatması,hydrogen-enhanced decohesion,candidate,P/W,hydrogen[\s‐‑–—-]*enhanced[\s‐‑–—-]+decohesion
+DAMAGE_MECHANISM,mechanism,hydrogen-enhanced decohesion,hidrojenin atomlar arası bağları zayıflatması,HEDE,review,P/W,HEDE
+DAMAGE_MECHANISM,mechanism,hydrogen-enhanced decohesion,hidrojenin atomlar arası bağları zayıflatması,hydrogen-enhanced de-cohesion,candidate,P/W,hydrogen[\s‐‑–—-]*enhanced[\s‐‑–—-]+de[\s‐‑–—-]*cohesion
+DAMAGE_MECHANISM,mechanism,hydrogen-induced cracking,hidrojen kaynaklı çatlama,hydrogen-induced cracking,candidate,P/W,hydrogen[\s‐‑–—-]*induced[\s‐‑–—-]+cracking
+DAMAGE_MECHANISM,mechanism,hydrogen-induced cracking,hidrojen kaynaklı çatlama,HIC,review,P/W,HIC
+DAMAGE_MECHANISM,mechanism,hydrogen-assisted cracking,hidrojen destekli çatlama,hydrogen-assisted cracking,candidate,P/W,hydrogen[\s‐‑–—-]*assisted[\s‐‑–—-]+cracking
+DAMAGE_MECHANISM,mechanism,hydrogen-assisted cracking,hidrojen destekli çatlama,HAC,review,P/W,HAC
+DAMAGE_MECHANISM,mechanism,stress corrosion cracking,gerilmeli korozyon çatlaması,stress corrosion cracking,candidate,P/W,stress[\s‐‑–—-]+corrosion[\s‐‑–—-]+cracking
+DAMAGE_MECHANISM,mechanism,stress corrosion cracking,gerilmeli korozyon çatlaması,SCC,review,P/W,SCC
+DAMAGE_MECHANISM,crack_growth,fatigue crack growth,yorulma çatlağı büyümesi,fatigue crack growth,candidate,P/N,fatigue[\s‐‑–—-]+crack[\s‐‑–—-]+growth
+DAMAGE_MECHANISM,crack_growth,fatigue crack growth,yorulma çatlağı büyümesi,FCG,review,P/N,FCG
+DAMAGE_MECHANISM,crack_growth,fatigue crack growth,yorulma çatlağı büyümesi,FCGR,review,P/N,FCGR
+DAMAGE_MECHANISM,crack_growth,fatigue crack growth,yorulma çatlağı büyümesi,fatigue crack propagation,candidate,P/N,fatigue[\s‐‑–—-]+crack[\s‐‑–—-]+propagation
+DAMAGE_MECHANISM,crack_growth,fatigue crack growth,yorulma çatlağı büyümesi,fatigue crack growth rate,candidate,P/N,fatigue[\s‐‑–—-]+crack[\s‐‑–—-]+growth[\s‐‑–—-]+rate
+DAMAGE_MECHANISM,crack_growth,fatigue crack growth,yorulma çatlağı büyümesi,fatigue crack growth rates,candidate,P/N,fatigue[\s‐‑–—-]+crack[\s‐‑–—-]+growth[\s‐‑–—-]+rates
+DAMAGE_MECHANISM,property_loss,ductility loss,süneklik kaybı,loss of ductility,candidate,P,loss[\s‐‑–—-]+of[\s‐‑–—-]+ductility
+DAMAGE_MECHANISM,property_loss,ductility loss,süneklik kaybı,reduction in ductility,candidate,P,reduction[\s‐‑–—-]+in[\s‐‑–—-]+ductility
+DAMAGE_MECHANISM,property_loss,ductility loss,süneklik kaybı,decreased ductility,candidate,P,decreased[\s‐‑–—-]+ductility
+DAMAGE_MECHANISM,property_loss,ductility loss,süneklik kaybı,reduced ductility,candidate,P,reduced[\s‐‑–—-]+ductility
+DAMAGE_MECHANISM,property_loss,ductility loss,süneklik kaybı,decrease in ductility,candidate,P,decrease[\s‐‑–—-]+in[\s‐‑–—-]+ductility
+DAMAGE_MECHANISM,property_loss,ductility loss,süneklik kaybı,ductility decreased,candidate,P,ductility[\s‐‑–—-]+decreased
+DAMAGE_MECHANISM,property_loss,fracture toughness reduction,kırılma tokluğu azalması,fracture toughness reduction,candidate,P,fracture[\s‐‑–—-]+toughness[\s‐‑–—-]+reduction
+DAMAGE_MECHANISM,property_loss,fracture toughness reduction,kırılma tokluğu azalması,reduced fracture toughness,candidate,P,reduced[\s‐‑–—-]+fracture[\s‐‑–—-]+toughness
+DAMAGE_MECHANISM,property_loss,fracture toughness reduction,kırılma tokluğu azalması,reduction in fracture toughness,candidate,P,reduction[\s‐‑–—-]+in[\s‐‑–—-]+fracture[\s‐‑–—-]+toughness
+DAMAGE_MECHANISM,property_loss,fracture toughness reduction,kırılma tokluğu azalması,loss of fracture toughness,candidate,P,loss[\s‐‑–—-]+of[\s‐‑–—-]+fracture[\s‐‑–—-]+toughness
+DAMAGE_MECHANISM,property_loss,fracture toughness reduction,kırılma tokluğu azalması,decrease in fracture toughness,candidate,P,decrease[\s‐‑–—-]+in[\s‐‑–—-]+fracture[\s‐‑–—-]+toughness
+DAMAGE_MECHANISM,property_loss,fracture toughness reduction,kırılma tokluğu azalması,fracture toughness decreased,candidate,P,fracture[\s‐‑–—-]+toughness[\s‐‑–—-]+decreased
+DAMAGE_MECHANISM,fracture_surface,quasi-cleavage,yarı klivaj,quasi-cleavage,candidate,P/W,quasi[\s‐‑–—-]*cleavage
+DAMAGE_MECHANISM,fracture_surface,quasi-cleavage,yarı klivaj,QC,review,P/W,QC
+DAMAGE_MECHANISM,fracture_surface,quasi-cleavage,yarı klivaj,quasi-cleavage fracture,candidate,P/W,quasi[\s‐‑–—-]*cleavage[\s‐‑–—-]+fracture
+DAMAGE_MECHANISM,fracture_surface,cleavage fracture,klivaj kırılması,cleavage fracture,candidate,P/W,cleavage[\s‐‑–—-]+fracture
+DAMAGE_MECHANISM,fracture_surface,cleavage fracture,klivaj kırılması,cleavage,candidate,P/W,cleavage
+DAMAGE_MECHANISM,fracture_surface,intergranular fracture,taneler arası kırılma,intergranular fracture,candidate,P/W,intergranular[\s‐‑–—-]+fracture
+DAMAGE_MECHANISM,fracture_surface,intergranular fracture,taneler arası kırılma,intergranular cracking,candidate,P/W,intergranular[\s‐‑–—-]+cracking
+DAMAGE_MECHANISM,fracture_surface,transgranular fracture,tane içi kırılma,transgranular fracture,candidate,P/W,transgranular[\s‐‑–—-]+fracture
+DAMAGE_MECHANISM,fracture_surface,transgranular fracture,tane içi kırılma,transgranular cracking,candidate,P/W,transgranular[\s‐‑–—-]+cracking
+DAMAGE_MECHANISM,fracture_surface,fish-eye,balıkgözü,fish-eye,candidate,P/T,fish[\s‐‑–—-]*eye
+DAMAGE_MECHANISM,fracture_surface,fish-eye,balıkgözü,fish-eyes,candidate,P/T,fish[\s‐‑–—-]*eyes
+DAMAGE_MECHANISM,fracture_surface,brittle fracture,gevrek kırılma,brittle fracture,candidate,DEV,brittle[\s‐‑–—-]+fracture
+DAMAGE_MECHANISM,fracture_surface,ductile fracture,sünek kırılma,ductile fracture,candidate,DEV,ductile[\s‐‑–—-]+fracture
+DAMAGE_MECHANISM,fracture_surface,cleavage cracking,klivaj çatlaması,cleavage cracking,candidate,DEV,cleavage[\s‐‑–—-]+cracking
+DAMAGE_MECHANISM,fracture_surface,secondary cracks,ikincil çatlaklar,secondary cracks,candidate,DEV,secondary[\s‐‑–—-]+cracks
+DAMAGE_MECHANISM,fracture_surface,micro-cracks,mikroçatlaklar,micro-cracks,candidate,DEV,micro[\s‐‑–—-]*cracks
+DAMAGE_MECHANISM,mechanism,hydrogen-assisted fracture,hidrojen destekli kırılma,hydrogen-assisted fracture,candidate,DEV,hydrogen[\s‐‑–—-]*assisted[\s‐‑–—-]+fracture
+DAMAGE_MECHANISM,mechanism,hydrogen-induced fracture,hidrojen kaynaklı kırılma,hydrogen-induced fracture,candidate,DEV,hydrogen[\s‐‑–—-]*induced[\s‐‑–—-]+fracture
+DAMAGE_MECHANISM,mechanism,hydrogen-induced damage,hidrojen kaynaklı hasar,hydrogen-induced damage,candidate,DEV,hydrogen[\s‐‑–—-]*induced[\s‐‑–—-]+damage
+DAMAGE_MECHANISM,mechanism,hydrogen-induced damage,hidrojen kaynaklı hasar,hydrogen damage,candidate,DEV,hydrogen[\s‐‑–—-]+damage
+DAMAGE_MECHANISM,mechanism,pitting corrosion,çukurcuk korozyonu,pitting corrosion,candidate,DEV,pitting[\s‐‑–—-]+corrosion
+DAMAGE_MECHANISM,mechanism,fatigue damage,yorulma hasarı,fatigue damage,candidate,DEV,fatigue[\s‐‑–—-]+damage
+DAMAGE_MECHANISM,crack_growth,crack initiation,çatlak başlangıcı,crack initiation,candidate,DEV,crack[\s‐‑–—-]+initiation
+DAMAGE_MECHANISM,crack_growth,hydrogen-assisted fatigue crack growth,hidrojen destekli yorulma çatlağı büyümesi,hydrogen-assisted fatigue crack growth,candidate,DEV,hydrogen[\s‐‑–—-]*assisted[\s‐‑–—-]+fatigue[\s‐‑–—-]+crack[\s‐‑–—-]+growth
+DAMAGE_MECHANISM,property_loss,elongation loss,uzama kaybı,elongation loss,candidate,DEV,elongation[\s‐‑–—-]+loss
+DAMAGE_MECHANISM,property_loss,ductility loss,süneklik kaybı,ductility loss,candidate,P,ductility[\s‐‑–—-]+loss
+DAMAGE_MECHANISM,property_loss,ductility loss,süneklik kaybı,ductility reduction,candidate,DEV,ductility[\s‐‑–—-]+reduction
+DAMAGE_MECHANISM,property_loss,fracture toughness reduction,kırılma tokluğu azalması,fracture toughness degradation,candidate,DEV,fracture[\s‐‑–—-]+toughness[\s‐‑–—-]+degradation

@@ -1,0 +1,21 @@
+H2_Blend,Impurity,Documents,IDs
+pure hydrogen,O2,4,13; 24; 107; 181
+gaseous hydrogen,O2,3,13; 22; 181
+gaseous hydrogen,impurity concentration (ppm),3,13; 22; 181
+pure hydrogen,impurity concentration (ppm),3,13; 24; 181
+H2 blend percentage,CH4,2,11; 135
+H2 blend percentage,CO,2,75; 147
+hydrogen-blended natural gas,CH4,2,11; 28
+hydrogen-blended natural gas,N2,2,65; 140
+pure hydrogen,CH4,2,11; 164
+H2 blend percentage,CO2,1,65
+H2 blend percentage,N2,1,65
+H2 blend percentage,O2,1,75
+H2 blend percentage,impurity concentration (ppm),1,75
+gaseous hydrogen,CH4,1,164
+gaseous hydrogen,CO,1,22
+gaseous hydrogen,N2,1,27
+hydrogen-blended natural gas,CO,1,22
+hydrogen-blended natural gas,CO2,1,65
+hydrogen-blended natural gas,O2,1,22
+hydrogen-blended natural gas,impurity concentration (ppm),1,22

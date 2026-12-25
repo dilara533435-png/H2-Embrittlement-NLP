@@ -1,0 +1,151 @@
+ID,Nehir_STEEL_GRADE,Nehir_MICROSTRUCTURE,Nehir_DAMAGE_MECHANISM
+1,X52,polygonal ferrite; pearlite; acicular ferrite; grain boundaries,ductile fracture; fracture toughness reduction
+2,X70,,hydrogen embrittlement; ductility loss; fish-eye; quasi-cleavage
+3,X70,high-angle grain boundaries; base metal,fatigue crack growth; hydrogen embrittlement
+4,X65,,hydrogen embrittlement
+5,X52,heat-affected zone,hydrogen embrittlement
+6,X80,,hydrogen embrittlement
+7,X65,,hydrogen embrittlement
+8,X52,base metal; welded joint; polygonal ferrite; granular bainite; bainite; carbides; grain boundaries; heat-affected zone,hydrogen embrittlement; secondary cracks; transgranular fracture
+9,X70,,hydrogen embrittlement; hydrogen-induced fracture
+11,X52M,welded joint; root weld metal,hydrogen embrittlement
+12,X52; X60; X70; X80,,hydrogen embrittlement
+13,X65,,
+14,X65,,hydrogen embrittlement; hydrogen-induced cracking; ductility loss
+15,L245MH; L360MH,,hydrogen embrittlement; secondary cracks; hydrogen-induced cracking; cleavage fracture; quasi-cleavage
+18,X52,,hydrogen embrittlement
+21,X70; X42,,hydrogen embrittlement; ductility loss
+22,X42,,hydrogen embrittlement; hydrogen-enhanced localized plasticity; hydrogen-enhanced decohesion
+23,,carbides,hydrogen embrittlement
+24,,,hydrogen embrittlement
+26,L360MH,welded joint; girth weld; base metal; heat-affected zone; weld metal; grain boundaries; inclusions,hydrogen embrittlement; fish-eye; cleavage fracture
+27,X52,acicular ferrite; proeutectoid ferrite; grain boundaries; inclusions,hydrogen embrittlement; fatigue crack growth
+28,X80,,hydrogen embrittlement
+29,L245,welded joint; non-metallic inclusions; dislocations; grain boundaries,hydrogen embrittlement; crack initiation
+32,X80,,hydrogen embrittlement; hydrogen-enhanced decohesion; brittle fracture; hydrogen-enhanced localized plasticity
+33,,base metal; inclusions; ferrite; Ti-rich inclusions; bainite,hydrogen embrittlement; brittle fracture; fish-eye
+34,API 5L-B; X52; X52QS,ferrite-pearlite; pearlite; dislocations; Al2O3; MnS,fracture toughness reduction; hydrogen-induced cracking; hydrogen-induced damage; brittle fracture; hydrogen embrittlement
+35,X65,,brittle fracture
+36,X52,MnS,hydrogen embrittlement; brittle fracture
+37,X52; X80,weld metal; acicular ferrite; grain boundaries,hydrogen embrittlement; elongation loss; fish-eye
+38,X70,,hydrogen embrittlement
+40,X65,ferrite-pearlite; pearlite,brittle fracture; micro-cracks
+41,X65,,hydrogen-assisted fracture
+42,X80,,hydrogen embrittlement; brittle fracture
+43,X70,inclusions; MnS,hydrogen embrittlement
+44,X52,ferrite,hydrogen-assisted cracking; ductility loss; hydrogen embrittlement; brittle fracture
+45,X65,MnS; Al2O3; inclusions,hydrogen embrittlement; secondary cracks; crack initiation
+47,X60,,hydrogen embrittlement; hydrogen-induced cracking; hydrogen-induced damage; quasi-cleavage; hydrogen-enhanced localized plasticity; hydrogen-enhanced decohesion; ductile fracture; brittle fracture
+48,X65,base metal; coarse-grained heat-affected zone; welded joint; quasi-polygonal ferrite; bainite; carbides; dislocations; martensite; martensite-austenite constituent,stress corrosion cracking; hydrogen embrittlement
+49,,,hydrogen embrittlement; fracture toughness reduction
+50,X80,,hydrogen embrittlement
+51,X80,inclusions,hydrogen embrittlement
+52,X52,,hydrogen embrittlement
+53,X70; X80; X100,,hydrogen embrittlement; hydrogen-induced fracture
+54,X52,,hydrogen embrittlement; fatigue crack growth
+55,X52,base metal; weld metal; weld zone; grain boundaries,hydrogen embrittlement; fatigue crack growth
+58,X80,base metal,hydrogen embrittlement
+59,X60,dislocations; pearlite,hydrogen embrittlement; ductile fracture
+60,X60,,hydrogen embrittlement; hydrogen-assisted fracture
+62,X52,carbides; bainite,hydrogen embrittlement; elongation loss; hydrogen-enhanced localized plasticity; hydrogen-enhanced decohesion; fish-eye
+63,X65,martensite; acicular ferrite; bainite; martensite-austenite constituent; inclusions,hydrogen embrittlement
+64,,ferrite-pearlite; pearlite; ferrite; cementite,hydrogen embrittlement
+65,X65,,hydrogen embrittlement; elongation loss; quasi-cleavage; secondary cracks
+71,X70,,hydrogen embrittlement
+72,X65,,hydrogen embrittlement
+73,X80,austenite; welded joint; heat-affected zone; weld zone; retained austenite; martensite,hydrogen-assisted cracking; elongation loss
+74,X65,grain boundaries; dislocations; high-angle grain boundaries,hydrogen embrittlement; hydrogen-induced cracking
+75,X80,,hydrogen embrittlement; hydrogen-induced damage; fatigue crack growth
+78,X52; X65,coarse-grained heat-affected zone; quasi-polygonal ferrite; granular bainite; lath bainite; heat-affected zone,hydrogen embrittlement
+81,X56; X60; X70,ferrite; pearlite; grain boundaries; dislocations,hydrogen embrittlement
+82,X65,welded joint; heat-affected zone; martensite-austenite constituent,hydrogen embrittlement
+84,X70,,hydrogen embrittlement
+86,X52,polygonal ferrite; pearlite; bainite; MnS; ferrite-pearlite,hydrogen embrittlement; hydrogen-induced fracture; fatigue crack growth
+88,,grain boundaries; high-angle grain boundaries,hydrogen embrittlement; ductile fracture; quasi-cleavage
+89,X65,weld metal; heat-affected zone; base metal; ferrite; pearlite,hydrogen embrittlement; cleavage fracture
+90,X65,ferrite-pearlite; base metal; weld metal; heat-affected zone; pearlite,hydrogen embrittlement; ductility loss; quasi-cleavage; hydrogen-enhanced localized plasticity; hydrogen-enhanced decohesion
+91,,welded joint,hydrogen embrittlement
+92,X80,,hydrogen embrittlement; ductility loss
+93,X65,,ductile fracture; brittle fracture; secondary cracks
+95,X52; X60; X70,,hydrogen embrittlement
+97,X52; X52Nb-V; X52C-Mn,ferrite,hydrogen embrittlement
+98,X80,,hydrogen embrittlement
+99,X80,,hydrogen embrittlement
+100,X65,polygonal ferrite; pearlite; granular bainite; grain boundaries,hydrogen embrittlement; hydrogen-induced damage
+101,,,hydrogen embrittlement; ductility loss
+102,X70,,hydrogen embrittlement; hydrogen-induced cracking
+103,X80,dislocations,quasi-cleavage; hydrogen embrittlement; cleavage cracking
+104,X70,heat-affected zone; welded joint; coarse-grained heat-affected zone; base metal; weld metal; bainite; ferrite; grain boundaries; austenite,stress corrosion cracking
+106,X70,,hydrogen embrittlement
+107,,,hydrogen embrittlement
+108,X65,weld metal; coarse-grained heat-affected zone; base metal; grain boundary ferrite,hydrogen embrittlement; fracture toughness reduction; cleavage cracking; cleavage fracture
+109,X52,base metal; heat-affected zone; fusion zone; non-metallic inclusions,hydrogen embrittlement
+110,X70,,hydrogen embrittlement
+111,X80,girth weld,hydrogen embrittlement; crack initiation
+112,grade 290,base metal,hydrogen embrittlement; cleavage fracture; quasi-cleavage; micro-cracks
+113,X80,welded joint; weld metal; grain boundaries,fatigue damage; hydrogen embrittlement; intergranular fracture; quasi-cleavage; ductile fracture
+114,X80,welded joint; base metal; weld metal; heat-affected zone,fatigue crack growth; hydrogen embrittlement
+115,X70,ferrite; bainite; pearlite,
+117,X70,,hydrogen embrittlement
+118,X80,,
+119,X52; X65; X100,,hydrogen embrittlement
+120,X65,ferrite; inclusions; acicular ferrite; high-angle grain boundaries,hydrogen embrittlement; hydrogen-induced damage
+121,X65,welded joint; dislocations; heat-affected zone; fine-grained heat-affected zone; base metal; weld metal; coarse-grained heat-affected zone; bainite; martensite-austenite constituent,quasi-cleavage; hydrogen embrittlement
+122,X65,,elongation loss; crack initiation; ductility loss
+124,X65,base metal; heat-affected zone; weld metal,crack initiation; hydrogen embrittlement; brittle fracture; fatigue damage
+127,X80,martensite-austenite constituent; dislocations,micro-cracks; hydrogen-enhanced localized plasticity
+128,X52,,fatigue crack growth; quasi-cleavage
+130,X60,base metal; coarse-grained heat-affected zone; weld zone; heat-affected zone; dislocations; high-angle grain boundaries,hydrogen embrittlement
+131,X80,base metal; bainite; ferrite,ductile fracture
+132,,,hydrogen embrittlement
+134,X70,,hydrogen embrittlement; fracture toughness reduction
+135,X70,,hydrogen embrittlement
+137,,,hydrogen embrittlement; stress corrosion cracking; cleavage fracture
+139,X70,,pitting corrosion
+140,X80,,hydrogen embrittlement
+141,X70,welded joint; base metal,hydrogen embrittlement; hydrogen-assisted fracture
+142,X70,,hydrogen embrittlement; quasi-cleavage
+143,X80,corrosion product film; ferrite,stress corrosion cracking; pitting corrosion
+145,X70,ferrite,hydrogen embrittlement; crack initiation; hydrogen-assisted fracture; quasi-cleavage
+146,X80,girth weld; base metal; heat-affected zone; weld zone; grain boundaries; high-angle grain boundaries; ferrite; cementite,hydrogen-induced cracking; hydrogen embrittlement; hydrogen-induced damage; crack initiation
+147,X80,,hydrogen embrittlement
+148,X70,,stress corrosion cracking; hydrogen embrittlement
+150,X100,welded joint; dislocations; grain boundaries; ferrite; martensite,hydrogen embrittlement; hydrogen-induced damage; elongation loss; hydrogen-induced cracking
+152,X65; X52; X70,ferrite; bainite; ferrite-pearlite; pearlite,
+154,X80,,stress corrosion cracking; ductile fracture; hydrogen embrittlement
+155,X70,heat-affected zone,hydrogen embrittlement; crack initiation; hydrogen-induced fracture
+156,,,hydrogen embrittlement
+157,X52,welded joint; base metal; heat-affected zone; weld metal,hydrogen-induced fracture; quasi-cleavage
+158,X65,,hydrogen-induced fracture; hydrogen embrittlement
+160,X70,ferrite; martensite; tempered martensite,hydrogen embrittlement; ductility loss; hydrogen-induced damage
+161,X65,coarse-grained heat-affected zone; lath bainite; dislocations; martensite-austenite constituent; ferrite; austenite,hydrogen-assisted cracking; hydrogen embrittlement
+162,X70,heat-affected zone,hydrogen embrittlement; crack initiation
+163,X80,,hydrogen embrittlement; hydrogen-assisted fatigue crack growth; fatigue crack growth; quasi-cleavage; hydrogen-enhanced localized plasticity; hydrogen-enhanced decohesion
+164,X42; X52,base metal; weld metal; acicular ferrite; grain boundaries; ferrite-pearlite; ferrite,
+167,X80,,fatigue crack growth; hydrogen embrittlement
+168,X70,,hydrogen embrittlement; hydrogen-induced cracking
+169,X52,,hydrogen embrittlement
+170,,dislocations; carbides,hydrogen embrittlement; fatigue crack growth
+172,X52,heat-affected zone; base metal; subcritical heat-affected zone; coarse-grained heat-affected zone; weld metal; fine-grained heat-affected zone; pearlite; acicular ferrite,
+173,X100,,hydrogen embrittlement
+174,X52,,fatigue crack growth
+176,X65,,hydrogen embrittlement
+177,X65,inclusions; pearlite,crack initiation
+179,X52; X42,pearlite; grain boundaries,hydrogen embrittlement
+180,X65,weld metal; heat-affected zone; base metal; Ti-rich inclusions; martensite-austenite constituent; austenite; grain boundaries,hydrogen embrittlement; hydrogen-induced cracking
+181,,,hydrogen embrittlement
+182,X80,,hydrogen embrittlement
+184,X65,heat-affected zone,
+185,X80,girth weld; bainite; granular bainite; lath bainite; grain boundaries; martensite-austenite constituent,crack initiation
+186,X80,,
+188,X65,acicular ferrite,fatigue crack growth; quasi-cleavage
+189,X80,girth weld; weld zone; grain boundaries,hydrogen embrittlement
+190,,,hydrogen embrittlement
+191,X80,,fatigue crack growth
+192,X65,,hydrogen embrittlement
+193,X65,welded joint; acicular ferrite; grain boundary ferrite,hydrogen embrittlement
+194,X80,,hydrogen embrittlement; quasi-cleavage
+195,X52,,hydrogen embrittlement
+197,X80,,hydrogen embrittlement
+199,X70,,hydrogen embrittlement; ductile fracture; hydrogen-enhanced localized plasticity
+200,X80,,
